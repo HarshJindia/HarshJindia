@@ -42,18 +42,11 @@ Each repository has standalone documentation, examples and validation tests. The
 | [RNA velocity & developmental trajectories](https://github.com/HarshJindia/scvelo-pancreas-dentategyrus-analysis) | Standard versus dynamical RNA velocity, latent time, and gene-level phase portraits | Python · scVelo · Scanpy |
 | [Lung cancer scRNA-seq analysis](https://github.com/HarshJindia/scrna-gse131907-protease-singler-edger-analysis) | Cell annotation, expression summaries, module scoring and pseudobulk DE | R · SingleR · edgeR |
 
-## Selected visualizations
+## Selected results
 
-<p align="center">
-  <a href="https://github.com/HarshJindia/scvelo-pancreas-dentategyrus-analysis">
-    <img width="46%" alt="Pancreas RNA velocity stream plot" src="https://raw.githubusercontent.com/HarshJindia/scvelo-pancreas-dentategyrus-analysis/main/figures/scvelo__03_velocity_stream.png">
-  </a>
-  <a href="https://github.com/HarshJindia/llm_guided_scrna_spatial_mouse_brain">
-    <img width="46%" alt="Mouse brain spatial transcriptomics cell-type signatures" src="https://raw.githubusercontent.com/HarshJindia/llm_guided_scrna_spatial_mouse_brain/main/outputs/spatial_scatter_dominant_celltype_v2.png">
-  </a>
-</p>
+![Public-data results: biomedical model evaluation and mouse brain spatial signatures](assets/profile-results.svg)
 
-RNA velocity in developmental pancreas (left) and spatial cell-type signature mapping in mouse brain (right). Both are drawn from the public projects linked above.
+Held-out classification performance on the public WDBC dataset and spatial signature summaries from the mouse brain project. The underlying results and full figures are available in the [ML benchmark](https://github.com/HarshJindia/biomedical-ml-benchmark), [spatial transcriptomics project](https://github.com/HarshJindia/llm_guided_scrna_spatial_mouse_brain), and [RNA velocity analysis](https://github.com/HarshJindia/scvelo-pancreas-dentategyrus-analysis).
 
 ## Technical experience
 

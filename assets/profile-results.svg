@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="385" viewBox="0 0 1080 385" role="img" aria-labelledby="chart-title chart-desc">
+<title id="chart-title">Selected public-data project results</title>
+<desc id="chart-desc">Four biomedical classification models compared by held-out balanced accuracy, and dominant mouse brain spatial spot signatures summarised by percentage.</desc>
+<rect width="1080" height="385" fill="#f1f5f9" rx="12"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172b4d" font-size="16">
+<rect x="12" y="12" width="522" height="361" fill="#fff" stroke="#d7e1eb" rx="10"/>
+<rect x="546" y="12" width="522" height="361" fill="#fff" stroke="#d7e1eb" rx="10"/>
+<rect x="32" y="32" width="5" height="55" rx="2.5" fill="#256b9e"/>
+<rect x="566" y="32" width="5" height="55" rx="2.5" fill="#16857a"/>
+<text x="50" y="52" font-size="23" font-weight="bold">Biomedical ML benchmark</text>
+<text x="50" y="77" font-size="15" fill="#52667d">Public WDBC dataset · 143 held-out records</text>
+<text x="584" y="52" font-size="23" font-weight="bold">Mouse brain spatial analysis</text>
+<text x="584" y="77" font-size="15" fill="#52667d">2,702 spots · highest-scoring cell-type signature</text>
+<text x="32" y="108" font-weight="bold" font-size="15" fill="#52667d">Model</text>
+<text x="502" y="108" text-anchor="end" font-weight="bold" font-size="15" fill="#52667d">Balanced accuracy</text>
+<text x="32" y="147" font-size="16">RBF SVM</text><line x1="212" y1="142" x2="452" y2="142" stroke="#e6edf4" stroke-width="3" stroke-linecap="round"/><circle cx="429.3584905660377" cy="142" r="6.5" fill="#1b6097" stroke="#fff" stroke-width="1.5"/><text x="502" y="147" font-weight="bold" text-anchor="end" font-size="16">98.1%</text>
+<text x="32" y="191" font-size="16">Logistic regression</text><line x1="212" y1="186" x2="452" y2="186" stroke="#e6edf4" stroke-width="3" stroke-linecap="round"/><circle cx="418.0377358490566" cy="186" r="6.5" fill="#5b8fb4" stroke="#fff" stroke-width="1.5"/><text x="502" y="191" font-weight="bold" text-anchor="end" font-size="16">97.2%</text>
+<text x="32" y="235" font-size="16">Random forest</text><line x1="212" y1="230" x2="452" y2="230" stroke="#e6edf4" stroke-width="3" stroke-linecap="round"/><circle cx="395.3962264150943" cy="230" r="6.5" fill="#5b8fb4" stroke="#fff" stroke-width="1.5"/><text x="502" y="235" font-weight="bold" text-anchor="end" font-size="16">95.3%</text>
+<text x="32" y="279" font-size="16">Deep MLP</text><line x1="212" y1="274" x2="452" y2="274" stroke="#e6edf4" stroke-width="3" stroke-linecap="round"/><circle cx="332.1257861635219" cy="274" r="6.5" fill="#5b8fb4" stroke="#fff" stroke-width="1.5"/><text x="502" y="279" font-weight="bold" text-anchor="end" font-size="16">90.0%</text>
+<line x1="212" y1="300" x2="452" y2="300" stroke="#a9bacb"/>
+<line x1="212" y1="300" x2="212" y2="305" stroke="#8ca0b5"/><text x="212" y="322" text-anchor="middle" font-size="13" fill="#536a80">80%</text>
+<line x1="272" y1="300" x2="272" y2="305" stroke="#8ca0b5"/><text x="272" y="322" text-anchor="middle" font-size="13" fill="#536a80">85%</text>
+<line x1="332" y1="300" x2="332" y2="305" stroke="#8ca0b5"/><text x="332" y="322" text-anchor="middle" font-size="13" fill="#536a80">90%</text>
+<line x1="392" y1="300" x2="392" y2="305" stroke="#8ca0b5"/><text x="392" y="322" text-anchor="middle" font-size="13" fill="#536a80">95%</text>
+<line x1="452" y1="300" x2="452" y2="305" stroke="#8ca0b5"/><text x="452" y="322" text-anchor="middle" font-size="13" fill="#536a80">100%</text>
+<text x="32" y="351" font-size="13" fill="#52667d">Independent test split; 0.5 classification threshold.</text>
+<text x="566" y="108" font-weight="bold" font-size="15" fill="#52667d">Dominant signature</text>
+<text x="1040" y="108" text-anchor="end" font-weight="bold" font-size="15" fill="#52667d">Share of spots</text>
+<text x="566" y="143" font-size="16">Excitatory neuron</text><rect x="765" y="128" width="197.830310880829" height="18" rx="4" fill="#117a70"/><text x="1040" y="143" font-weight="bold" text-anchor="end" font-size="16">38.6%</text>
+<text x="566" y="178" font-size="16">Oligodendrocyte</text><rect x="765" y="163" width="80.61158401184309" height="18" rx="4" fill="#58a69c"/><text x="1040" y="178" font-weight="bold" text-anchor="end" font-size="16">15.7%</text>
+<text x="566" y="213" font-size="16">Astrocyte</text><rect x="765" y="198" width="74.73168023686158" height="18" rx="4" fill="#58a69c"/><text x="1040" y="213" font-weight="bold" text-anchor="end" font-size="16">14.6%</text>
+<text x="566" y="248" font-size="16">Inhibitory neuron</text><rect x="765" y="233" width="61.45447816432273" height="18" rx="4" fill="#58a69c"/><text x="1040" y="248" font-weight="bold" text-anchor="end" font-size="16">12.0%</text>
+<text x="566" y="283" font-size="16">Other signatures</text><rect x="765" y="268" width="97.87194670614359" height="18" rx="4" fill="#9bb7b6"/><text x="1040" y="283" font-weight="bold" text-anchor="end" font-size="16">19.1%</text>
+<line x1="765" y1="300" x2="970" y2="300" stroke="#a9bacb"/>
+<line x1="765" y1="300" x2="765" y2="305" stroke="#8ca0b5"/><text x="765" y="322" text-anchor="middle" font-size="13" fill="#536a80">0%</text>
+<line x1="816.25" y1="300" x2="816.25" y2="305" stroke="#8ca0b5"/><text x="816.25" y="322" text-anchor="middle" font-size="13" fill="#536a80">10%</text>
+<line x1="867.5" y1="300" x2="867.5" y2="305" stroke="#8ca0b5"/><text x="867.5" y="322" text-anchor="middle" font-size="13" fill="#536a80">20%</text>
+<line x1="918.75" y1="300" x2="918.75" y2="305" stroke="#8ca0b5"/><text x="918.75" y="322" text-anchor="middle" font-size="13" fill="#536a80">30%</text>
+<line x1="970" y1="300" x2="970" y2="305" stroke="#8ca0b5"/><text x="970" y="322" text-anchor="middle" font-size="13" fill="#536a80">40%</text>
+<text x="566" y="351" font-size="13" fill="#52667d">Spot signature labels are not cell-type abundance estimates.</text>
+</g>
+</svg>
