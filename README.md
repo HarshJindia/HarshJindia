@@ -11,6 +11,12 @@ I build reproducible computational workflows for transcriptomics, single-cell an
 
 The reusable omics workflows draw on research analysis scripts developed on an HPC environment before this portfolio was published. Archived source-file modification dates span July 20–November 20, 2026. The public examples were reorganized, generalized, documented and tested on December 2, 2026; GitHub commit dates reflect that publication and refactoring, not the original research timeline. The newly created ML benchmark and deep autoencoder are separate portfolio demonstrations developed in December 2026.
 
+## Generative AI & agentic systems
+
+| Project | What it demonstrates | Stack |
+| --- | --- | --- |
+| [Agentic bioinformatics workflows](https://github.com/HarshJindia/agentic-bioinformatics-workflows) | Bounded scientific tool selection, structured state, QC and approval gates, grounded reports, and a 12-case offline evaluation | Python · OpenAI API adapter · LangGraph adapter · FastAPI |
+
 ## Machine learning & deep learning
 
 | Project | What it demonstrates | Stack |
@@ -55,6 +61,7 @@ Held-out classification performance on the public WDBC dataset and spatial signa
 | Programming | R, Python, SQL, Bash |
 | Single-cell & multi-omics | Seurat, Scanpy, SingleR, Monocle3; scRNA-seq, scATAC-seq, CITE-seq, TEA-seq |
 | Statistics & interpretation | Pseudobulk differential expression, donor-aware comparisons, pathway enrichment, trajectory analysis |
+| Generative AI & agents | Function calling, structured outputs, bounded workflow orchestration, LLM API integration, policy evaluation |
 | Machine learning | scikit-learn, Random Forest, XGBoost, neural networks, autoencoders, PCA, cross-validation, model evaluation |
 | Reproducible computing | Git, SLURM, Docker, Nextflow, Snakemake |
 | Visualization | ggplot2, Matplotlib, single-cell embeddings, publication-oriented figures |
