@@ -1,37 +1,46 @@
-# Hi, I'm Harshit
+# Harshit Jindia
 
-I work on bioinformatics and computational biology projects, mainly in single cell transcriptomics, RNA seq analysis, immune repertoire analysis, and reproducible workflow development. I am also interested in using LLMs and prompt based AI workflows to support biological data analysis, interpretation, and exploratory research.
+**Computational Biologist | Bioinformatics & Data Science**
 
-Here you'll find analysis notebooks, bioinformatics pipelines, and automation focused on making omics data easier to process, interpret, and visualize.
+M.S. in Biomedical Engineering, University of Florida
 
-## What I build
-- Single cell RNA seq workflows
-- RNA seq and NGS processing pipelines
-- QC and reporting automation
-- Machine learning projects for biological data
-- LLM and prompt based analysis workflows
-- Reproducible workflows using containers and workflow managers
+I build reproducible computational workflows for transcriptomics, single-cell and spatial omics, and biological data analysis. My work combines statistical modeling, machine learning, biological interpretation, and high-performance computing to turn complex datasets into interpretable results.
 
-## Tools I use
-**Languages:** R, Python, SQL, Bash  
-**Bioinformatics:** Seurat, Scanpy, SingleR, Monocle3, edgeR, DESeq2, QIIME2, MiXCR, TRUST4  
-**Workflow:** Nextflow, Snakemake, Docker, Git, SLURM, AWS Terra  
-**AI workflows:** LLM based analysis, prompt driven interpretation, notebook based exploratory workflows
+## Featured projects
 
-## Interests
-- Cell type annotation
-- Pathway level analysis
-- Trajectory and pseudotime analysis
-- Multi sample integration
-- Reproducible omics workflows
-- Biological data visualization
-- LLM guided analysis and interpretation
+| Project | What it demonstrates | Stack |
+| --- | --- | --- |
+| [Single-cell & spatial transcriptomics](https://github.com/HarshJindia/llm_guided_scrna_spatial_mouse_brain) | Marker-based cell annotation, LLM-assisted review, and spatial signature mapping in mouse brain | Python · Scanpy · Squidpy |
+| [RNA velocity & developmental trajectories](https://github.com/HarshJindia/scvelo-pancreas-dentategyrus-analysis) | Standard versus dynamical RNA velocity, latent time, and gene-level phase portraits | Python · scVelo · Scanpy |
+| [Machine learning for PBMC cell types](https://github.com/HarshJindia/pbmc_cell_type_ml) | Seurat preprocessing, PCA, Random Forest and XGBoost evaluation on public PBMC data | R · Seurat · XGBoost |
+| [Lung cancer scRNA-seq analysis](https://github.com/HarshJindia/scrna-gse131907-protease-singler-edger-analysis) | Cell annotation, expression summaries, module scoring and pseudobulk differential expression using GSE131907 | R · SingleR · edgeR |
 
-## About this profile
-I use this space to share projects that are practical, reproducible, and biologically meaningful, mostly across computational biology, data analysis, workflow engineering, and AI assisted analysis.
+## Selected visualizations
 
-## Currently exploring
-- End to end omics pipeline design
-- Better sequencing QC reporting
-- Machine learning for biological classification
-- LLM guided analysis for transcriptomics and biological interpretation
+<p align="center">
+  <a href="https://github.com/HarshJindia/scvelo-pancreas-dentategyrus-analysis">
+    <img width="46%" alt="Pancreas RNA velocity stream plot" src="https://raw.githubusercontent.com/HarshJindia/scvelo-pancreas-dentategyrus-analysis/main/figures/scvelo__03_velocity_stream.png">
+  </a>
+  <a href="https://github.com/HarshJindia/llm_guided_scrna_spatial_mouse_brain">
+    <img width="46%" alt="Mouse brain spatial transcriptomics cell-type signatures" src="https://raw.githubusercontent.com/HarshJindia/llm_guided_scrna_spatial_mouse_brain/main/outputs/spatial_scatter_dominant_celltype_v2.png">
+  </a>
+</p>
+
+RNA velocity in developmental pancreas (left) and spatial cell-type signature mapping in mouse brain (right). Both are drawn from the public projects linked above.
+
+## Technical experience
+
+| Area | Tools & methods |
+| --- | --- |
+| Programming | R, Python, SQL, Bash |
+| Single-cell & multi-omics | Seurat, Scanpy, SingleR, Monocle3; scRNA-seq, scATAC-seq, CITE-seq, TEA-seq |
+| Statistics & interpretation | Pseudobulk differential expression, donor-aware comparisons, pathway enrichment, trajectory analysis |
+| Machine learning | scikit-learn, Random Forest, XGBoost, PCA, model evaluation |
+| Reproducible computing | Git, SLURM, Docker, Nextflow, Snakemake |
+| Visualization | ggplot2, Matplotlib, single-cell embeddings, publication-oriented figures |
+
+## Research interests
+
+Immune-cell heterogeneity, multi-omics integration, pathway-level analysis, cell-state transitions, and reproducible computational methods for biological discovery.
+
+This portfolio focuses on public-data projects and independently shareable methods. Research datasets and unpublished results are not included.
