@@ -6,6 +6,11 @@ M.S. in Biomedical Engineering, University of Florida
 
 I build reproducible computational workflows for transcriptomics, single-cell and spatial omics, and biological data analysis. My work combines statistical modeling, machine learning, biological interpretation, and high-performance computing to turn complex datasets into interpretable results.
 
+
+## Portfolio development timeline
+
+The reusable omics workflows draw on research analysis scripts developed on an HPC environment before this portfolio was published. Archived source-file modification dates span July 20–November 20, 2026. The public examples were reorganized, generalized, documented and tested on December 2, 2026; GitHub commit dates reflect that publication and refactoring, not the original research timeline. The newly created ML benchmark and deep autoencoder are separate portfolio demonstrations developed in December 2026.
+
 ## Machine learning & deep learning
 
 | Project | What it demonstrates | Stack |
