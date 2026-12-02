@@ -6,15 +6,29 @@ M.S. in Biomedical Engineering, University of Florida
 
 I build reproducible computational workflows for transcriptomics, single-cell and spatial omics, and biological data analysis. My work combines statistical modeling, machine learning, biological interpretation, and high-performance computing to turn complex datasets into interpretable results.
 
-## Featured projects
+## Reusable analysis workflows
+
+| Repository | Focus | Stack |
+| --- | --- | --- |
+| [Matched single-cell multi-omics](https://github.com/HarshJindia/reproducible-single-cell-multiomics) | Matched RNA–ATAC programs, feature coverage, Seurat and Shiny visualization | Python · R · Seurat |
+| [Pseudobulk differential expression](https://github.com/HarshJindia/pseudobulk-differential-expression) | Donor-aware count aggregation, paired statistics and edgeR | Python · R · edgeR |
+| [Pathway enrichment & GSEA](https://github.com/HarshJindia/pathway-enrichment-gsea) | Complete gene ranking, preranked enrichment and result preparation | Python · R · fgsea |
+| [Trajectory & pseudotime](https://github.com/HarshJindia/trajectory-pseudotime-analysis) | Monocle3 root selection, pseudotime bins and coverage | Python · R · Monocle3 |
+| [TCR repertoire analysis](https://github.com/HarshJindia/tcr-repertoire-analysis) | Within-sample clonal overlap and repertoire summaries | Python · pandas |
+| [Spatial transcriptomics QC](https://github.com/HarshJindia/spatial-transcriptomics-qc) | Exact spot alignment, coverage and spatial expression visualization | Python · Matplotlib |
+| [Cell–cell communication reports](https://github.com/HarshJindia/cell-cell-communication-reports) | QC and visualization of precomputed group-level communication results | Python · pandas |
+| [HPC workflow automation](https://github.com/HarshJindia/bioinformatics-hpc-workflows) | Manifest validation, SLURM job arrays and reproducible job outputs | Python · Bash · SLURM |
+
+Each repository has standalone documentation, examples and validation tests. These method demonstrations use synthetic data, while the projects below use published datasets.
+
+## Selected public-data projects
 
 | Project | What it demonstrates | Stack |
 | --- | --- | --- |
-| [Reproducible single-cell & multi-omics workflows](https://github.com/HarshJindia/reproducible-single-cell-multiomics) | Sample-aware pseudobulk, matched RNA/ATAC trajectories, repertoire overlap, spatial QC and reusable R workflows | Python · R · edgeR · Monocle3 |
 | [Single-cell & spatial transcriptomics](https://github.com/HarshJindia/llm_guided_scrna_spatial_mouse_brain) | Marker-based cell annotation, LLM-assisted review, and spatial signature mapping in mouse brain | Python · Scanpy · Squidpy |
 | [RNA velocity & developmental trajectories](https://github.com/HarshJindia/scvelo-pancreas-dentategyrus-analysis) | Standard versus dynamical RNA velocity, latent time, and gene-level phase portraits | Python · scVelo · Scanpy |
-| [Machine learning for PBMC cell types](https://github.com/HarshJindia/pbmc_cell_type_ml) | Seurat preprocessing, PCA, Random Forest and XGBoost evaluation on public PBMC data | R · Seurat · XGBoost |
-| [Lung cancer scRNA-seq analysis](https://github.com/HarshJindia/scrna-gse131907-protease-singler-edger-analysis) | Cell annotation, expression summaries, module scoring and pseudobulk differential expression using GSE131907 | R · SingleR · edgeR |
+| [Machine learning for PBMC cell types](https://github.com/HarshJindia/pbmc_cell_type_ml) | Seurat preprocessing, PCA, Random Forest and XGBoost evaluation | R · Seurat · XGBoost |
+| [Lung cancer scRNA-seq analysis](https://github.com/HarshJindia/scrna-gse131907-protease-singler-edger-analysis) | Cell annotation, expression summaries, module scoring and pseudobulk DE | R · SingleR · edgeR |
 
 ## Selected visualizations
 
