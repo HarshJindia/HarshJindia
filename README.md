@@ -10,6 +10,7 @@ I build reproducible computational workflows for transcriptomics, single-cell an
 
 | Project | What it demonstrates | Stack |
 | --- | --- | --- |
+| [Reproducible single-cell & multi-omics workflows](https://github.com/HarshJindia/HarshJindia/tree/main/portfolio/omics-workflows) | Sample-aware pseudobulk, matched RNA/ATAC trajectories, repertoire overlap, spatial QC and reusable R workflows | Python · R · edgeR · Monocle3 |
 | [Single-cell & spatial transcriptomics](https://github.com/HarshJindia/llm_guided_scrna_spatial_mouse_brain) | Marker-based cell annotation, LLM-assisted review, and spatial signature mapping in mouse brain | Python · Scanpy · Squidpy |
 | [RNA velocity & developmental trajectories](https://github.com/HarshJindia/scvelo-pancreas-dentategyrus-analysis) | Standard versus dynamical RNA velocity, latent time, and gene-level phase portraits | Python · scVelo · Scanpy |
 | [Machine learning for PBMC cell types](https://github.com/HarshJindia/pbmc_cell_type_ml) | Seurat preprocessing, PCA, Random Forest and XGBoost evaluation on public PBMC data | R · Seurat · XGBoost |
