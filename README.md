@@ -6,6 +6,14 @@ M.S. in Biomedical Engineering, University of Florida
 
 I build reproducible computational workflows for transcriptomics, single-cell and spatial omics, and biological data analysis. My work combines statistical modeling, machine learning, biological interpretation, and high-performance computing to turn complex datasets into interpretable results.
 
+## Machine learning & deep learning
+
+| Project | What it demonstrates | Stack |
+| --- | --- | --- |
+| [Biomedical ML benchmark](https://github.com/HarshJindia/biomedical-ml-benchmark) | Training-only cross-validation, logistic regression, random forest, SVM, multilayer neural network, held-out metrics and interpretation | Python · scikit-learn |
+| [Single-cell deep autoencoder](https://github.com/HarshJindia/single-cell-deep-autoencoder) | Neural network from scratch, backpropagation, Adam, donor-held-out validation, PCA baseline comparison | Python · NumPy |
+| [Machine learning for PBMC cell types](https://github.com/HarshJindia/pbmc_cell_type_ml) | Seurat preprocessing, PCA, Random Forest and XGBoost evaluation | R · Seurat · XGBoost |
+
 ## Reusable analysis workflows
 
 | Repository | Focus | Stack |
@@ -27,7 +35,6 @@ Each repository has standalone documentation, examples and validation tests. The
 | --- | --- | --- |
 | [Single-cell & spatial transcriptomics](https://github.com/HarshJindia/llm_guided_scrna_spatial_mouse_brain) | Marker-based cell annotation, LLM-assisted review, and spatial signature mapping in mouse brain | Python · Scanpy · Squidpy |
 | [RNA velocity & developmental trajectories](https://github.com/HarshJindia/scvelo-pancreas-dentategyrus-analysis) | Standard versus dynamical RNA velocity, latent time, and gene-level phase portraits | Python · scVelo · Scanpy |
-| [Machine learning for PBMC cell types](https://github.com/HarshJindia/pbmc_cell_type_ml) | Seurat preprocessing, PCA, Random Forest and XGBoost evaluation | R · Seurat · XGBoost |
 | [Lung cancer scRNA-seq analysis](https://github.com/HarshJindia/scrna-gse131907-protease-singler-edger-analysis) | Cell annotation, expression summaries, module scoring and pseudobulk DE | R · SingleR · edgeR |
 
 ## Selected visualizations
@@ -50,7 +57,7 @@ RNA velocity in developmental pancreas (left) and spatial cell-type signature ma
 | Programming | R, Python, SQL, Bash |
 | Single-cell & multi-omics | Seurat, Scanpy, SingleR, Monocle3; scRNA-seq, scATAC-seq, CITE-seq, TEA-seq |
 | Statistics & interpretation | Pseudobulk differential expression, donor-aware comparisons, pathway enrichment, trajectory analysis |
-| Machine learning | scikit-learn, Random Forest, XGBoost, PCA, model evaluation |
+| Machine learning | scikit-learn, Random Forest, XGBoost, neural networks, autoencoders, PCA, cross-validation, model evaluation |
 | Reproducible computing | Git, SLURM, Docker, Nextflow, Snakemake |
 | Visualization | ggplot2, Matplotlib, single-cell embeddings, publication-oriented figures |
 
