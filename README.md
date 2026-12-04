@@ -19,7 +19,9 @@ A public-data study combining spatial transcriptomics, quantitative method bench
 
 **Tools:** Python, Scanpy, AnnData, scikit-learn, PyTorch, SLURM, NVIDIA A100.
 
-The core analysis is complete, with code and aggregate results being released in stages. This is an exploratory single-specimen benchmark, not a clinical validation study.
+[Live dashboard](https://xenium-lung-cancer-harshjindia.streamlit.app/) · [Scientific report](https://github.com/HarshJindia/xenium-lung-cancer-spatial-analysis/blob/main/reports/Xenium_Lung_Cancer_ML_Scientific_Report.pdf)
+
+The core analysis is complete, with code, aggregate results and automated tests available. This is an exploratory single-specimen benchmark, not a clinical validation study.
 
 ## AI and machine learning
 
@@ -59,7 +61,7 @@ The core analysis is complete, with code and aggregate results being released in
 | Machine learning | PyTorch, scikit-learn, XGBoost, CNNs, autoencoders, model evaluation |
 | Generative AI | Structured outputs, tool calling, LLM API integration, bounded agentic workflows |
 | Computing and engineering | SLURM, Git, Docker, Nextflow, Snakemake, FastAPI |
-| Visualization | Matplotlib, ggplot2, Shiny |
+| Visualization | Matplotlib, ggplot2, Shiny, Streamlit |
 
 ---
 
