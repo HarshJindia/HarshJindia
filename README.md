@@ -6,7 +6,7 @@ M.S. Biomedical Engineering, University of Florida
 
 I develop reproducible computational workflows for single-cell and spatial omics, biological data analysis, and machine learning. My work spans Python, R, statistical modeling, deep learning, and high-performance computing.
 
-## Featured project
+## Featured projects
 
 ### [Xenium lung cancer spatial transcriptomics and deep learning](https://github.com/HarshJindia/xenium-lung-cancer-spatial-analysis)
 
@@ -22,6 +22,18 @@ A public-data study combining spatial transcriptomics, quantitative method bench
 [Live dashboard](https://xenium-lung-cancer-harshjindia.streamlit.app/) · [Scientific report](https://github.com/HarshJindia/xenium-lung-cancer-spatial-analysis/blob/main/reports/Xenium_Lung_Cancer_ML_Scientific_Report.pdf)
 
 The core analysis is complete, with code, aggregate results and automated tests available. This is an exploratory single-specimen benchmark, not a clinical validation study.
+
+### [Single-cell foundation model benchmark](https://github.com/HarshJindia/single-cell-foundation-model-benchmark)
+
+A comparison of PCA, scVI and hosted scGPT, Geneformer and UCE representations using public human lung single-cell data.
+
+- Evaluated **62,160 cells**, 28 annotated cell types and three held-out donors across eight model configurations.
+- Compared native and 50-dimensional representations using the same downstream classifier.
+- scGPT (50D) achieved **88.68% mean accuracy**, compared with 88.24% for PCA, with approximately 13-fold lower downstream runtime than native scGPT embeddings.
+
+**Tools:** Python, PyTorch, scVI, CELLxGENE Census, scikit-learn, Streamlit, GitHub Actions.
+
+[Scientific report](https://github.com/HarshJindia/single-cell-foundation-model-benchmark/blob/main/reports/foundation_model_report.pdf) · [Benchmark figures](https://github.com/HarshJindia/single-cell-foundation-model-benchmark/blob/main/reports/benchmark_figures.pdf)
 
 ## AI and machine learning
 
@@ -58,7 +70,7 @@ The core analysis is complete, with code, aggregate results and automated tests 
 | Programming | Python, R, SQL, Bash |
 | Single-cell and spatial omics | Scanpy, Seurat, AnnData, Squidpy, scVelo, Monocle3, SingleR; scRNA-seq, scATAC-seq, CITE-seq, TEA-seq, Xenium |
 | Statistical analysis | Pseudobulk, donor-aware comparisons, differential expression, enrichment analysis, trajectory analysis |
-| Machine learning | PyTorch, scikit-learn, XGBoost, CNNs, autoencoders, model evaluation |
+| Machine learning | PyTorch, scikit-learn, XGBoost, CNNs, autoencoders, scVI, foundation-model embedding evaluation |
 | Generative AI | Structured outputs, tool calling, LLM API integration, bounded agentic workflows |
 | Computing and engineering | SLURM, Git, Docker, Nextflow, Snakemake, FastAPI |
 | Visualization | Matplotlib, ggplot2, Shiny, Streamlit |
