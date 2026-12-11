@@ -8,6 +8,10 @@ I work on single cell and spatial transcriptomics, multiomics and machine learni
 
 ## Featured projects
 
+### [Ambulatory scheduling analytics](https://github.com/HarshJindia/ambulatory-scheduling-analytics)
+
+I built a SQL pipeline and Power BI dashboard to track no-shows, cancellations and booking lead time across 12,000 synthetic appointments. The report can be filtered by clinic and visit type.
+
 ### [Xenium lung cancer spatial transcriptomics and deep learning](https://github.com/HarshJindia/xenium-lung-cancer-spatial-analysis)
 
 I used a public Xenium lung cancer dataset to compare different preprocessing methods, study the spatial tissue structure and apply machine learning to expression and microscopy data.
